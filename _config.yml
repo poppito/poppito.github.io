@@ -176,6 +176,7 @@ exclude:
   - "*.gemspec"
   - docs
   - tools
+  - poppito.github.io.new
   - README.md
   - CHANGELOG.md
   - LICENSE

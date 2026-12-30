@@ -1,6 +1,6 @@
 self.importScripts('/assets/js/data/swcache.js');
 
-const cacheName = 'chirpy-20260425.185517';
+const cacheName = 'chirpy-20261230.194217';
 
 function verifyDomain(url) {
   for (const domain of allowedDomains) {

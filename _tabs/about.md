@@ -10,4 +10,4 @@ I am an engineering and people leader with 18+ years experience commercially. I 
 
 I also have some side-hustles - I publish apps and games on the Play and App stores some of which I monetise. Almost all proceeds go to charity (and some to keep this domain and my apple dev subscription, aws and firebase billing running!)
 
-Also, recently, I made [AppStats](https://appstats.org) - I reckon it's pretty cool (though I am probably biased).
+A little while ago my then 4 year old and I vibe coded [AudioSpark](https://audiospark.org). Also, recently, I made [AppStats](https://appstats.org), I reckon it's pretty cool (though I am probably biased).
