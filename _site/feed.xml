@@ -4,7 +4,7 @@
   <id>http://localhost:4000/</id>
   <title>Harsh Overseer</title>
   <subtitle></subtitle>
-  <updated>2027-01-01T11:42:26+11:00</updated>
+  <updated>2027-01-01T11:45:49+11:00</updated>
   <author>
     <name>Harsh Overseer</name>
     <uri>http://localhost:4000/</uri>
@@ -21,13 +21,13 @@
   
   <entry>
     <title>Six-Seven 🤷</title>
-    <link href="http://localhost:4000/posts/2026-12-30-Rules-for-2027/" rel="alternate" type="text/html" title="Six-Seven 🤷" />
-    <published>2026-12-30T06:00:00+11:00</published>
+    <link href="http://localhost:4000/posts/2027-01-01-Rules-for-2027/" rel="alternate" type="text/html" title="Six-Seven 🤷" />
+    <published>2027-01-01T06:00:00+11:00</published>
   
-    <updated>2026-12-30T06:00:00+11:00</updated>
+    <updated>2027-01-01T06:00:00+11:00</updated>
   
-    <id>http://localhost:4000/posts/2026-12-30-Rules-for-2027/</id>
-    <content src="http://localhost:4000/posts/2026-12-30-Rules-for-2027/" />
+    <id>http://localhost:4000/posts/2027-01-01-Rules-for-2027/</id>
+    <content src="http://localhost:4000/posts/2027-01-01-Rules-for-2027/" />
     <author>
       <name>Harsh Overseer</name>
     </author>
@@ -138,7 +138,7 @@ Its probably safe to say that AI assisted coding is not going away any time soo.
     <link href="http://localhost:4000/posts/2025-06-10-Building-AWS-Lambda-with-Nova-Lite/" rel="alternate" type="text/html" title="Building a serverless GenAI app with Nova foundation models and AWS Lambda" />
     <published>2025-06-10T09:00:00+10:00</published>
   
-    <updated>2025-07-31T21:49:09+10:00</updated>
+    <updated>2027-01-01T11:43:42+11:00</updated>
   
     <id>http://localhost:4000/posts/2025-06-10-Building-AWS-Lambda-with-Nova-Lite/</id>
     <content src="http://localhost:4000/posts/2025-06-10-Building-AWS-Lambda-with-Nova-Lite/" />
