@@ -1,17 +1,17 @@
 
 
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>http://localhost:4000/</id>
+  <id>https://embry.io/</id>
   <title>Harsh Overseer</title>
   <subtitle></subtitle>
-  <updated>2027-01-01T11:45:49+11:00</updated>
+  <updated>2027-01-01T14:18:07+11:00</updated>
   <author>
     <name>Harsh Overseer</name>
-    <uri>http://localhost:4000/</uri>
+    <uri>https://embry.io/</uri>
   </author>
-  <link rel="self" type="application/atom+xml" href="http://localhost:4000/feed.xml"/>
+  <link rel="self" type="application/atom+xml" href="https://embry.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en"
-    href="http://localhost:4000/"/>
+    href="https://embry.io/"/>
   <generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator>
   <rights> © 2027 Harsh Overseer </rights>
   <icon>/assets/img/favicons/favicon.ico</icon>
@@ -21,13 +21,13 @@
   
   <entry>
     <title>Six-Seven 🤷</title>
-    <link href="http://localhost:4000/posts/2027-01-01-Rules-for-2027/" rel="alternate" type="text/html" title="Six-Seven 🤷" />
+    <link href="https://embry.io/posts/2027-01-01-Rules-for-2027/" rel="alternate" type="text/html" title="Six-Seven 🤷" />
     <published>2027-01-01T06:00:00+11:00</published>
   
-    <updated>2027-01-01T06:00:00+11:00</updated>
+    <updated>2027-01-01T11:46:02+11:00</updated>
   
-    <id>http://localhost:4000/posts/2027-01-01-Rules-for-2027/</id>
-    <content src="http://localhost:4000/posts/2027-01-01-Rules-for-2027/" />
+    <id>https://embry.io/posts/2027-01-01-Rules-for-2027/</id>
+    <content src="https://embry.io/posts/2027-01-01-Rules-for-2027/" />
     <author>
       <name>Harsh Overseer</name>
     </author>
@@ -47,12 +47,13 @@
 
 
       Goodbye 2026, Hello 2027
+.
+I tend to reserve the end of year break and it’s downtime to make space for reflection, gratitude and some intentional planning for the year ahead.
 
-I’ve been off work for a week now and have genuinely enjoyed the downtime. I tend to reserve the end of year break to make space for reflection, gratitude and some intentional planning for the year ahead.
+The rate of change in the industry is incredible, so I am averse to making any bold predictions but here are 3 bets I want to make in 2027 (YYMV)
 
-The rate of change in the industry is incredible, so I am going to shy away from making any bold predictions but here are 3 bets I want to make in 2027 (YYMV)
-
-Integ...
+Exponentially learning
+We’re living through unprecedented times. I recentl...
     </summary>
   
 
@@ -61,13 +62,13 @@ Integ...
   
   <entry>
     <title>RAGs to riches (of information)</title>
-    <link href="http://localhost:4000/posts/2025-08-08-OpenSource-RAG-with-llamaindex-ollama/" rel="alternate" type="text/html" title="RAGs to riches (of information)" />
+    <link href="https://embry.io/posts/2025-08-08-OpenSource-RAG-with-llamaindex-ollama/" rel="alternate" type="text/html" title="RAGs to riches (of information)" />
     <published>2025-08-08T05:00:00+10:00</published>
   
     <updated>2025-08-08T05:00:00+10:00</updated>
   
-    <id>http://localhost:4000/posts/2025-08-08-OpenSource-RAG-with-llamaindex-ollama/</id>
-    <content src="http://localhost:4000/posts/2025-08-08-OpenSource-RAG-with-llamaindex-ollama/" />
+    <id>https://embry.io/posts/2025-08-08-OpenSource-RAG-with-llamaindex-ollama/</id>
+    <content src="https://embry.io/posts/2025-08-08-OpenSource-RAG-with-llamaindex-ollama/" />
     <author>
       <name>Harsh Overseer</name>
     </author>
@@ -99,13 +100,13 @@ In this guide, we’ll build a local RAG system with 100% open source components
   
   <entry>
     <title>An Open Source Copilot Alternative</title>
-    <link href="http://localhost:4000/posts/2025-07-29-OpenSource-Cursor-Alternative/" rel="alternate" type="text/html" title="An Open Source Copilot Alternative" />
+    <link href="https://embry.io/posts/2025-07-29-OpenSource-Cursor-Alternative/" rel="alternate" type="text/html" title="An Open Source Copilot Alternative" />
     <published>2025-07-29T08:00:00+10:00</published>
   
     <updated>2025-08-01T08:57:24+10:00</updated>
   
-    <id>http://localhost:4000/posts/2025-07-29-OpenSource-Cursor-Alternative/</id>
-    <content src="http://localhost:4000/posts/2025-07-29-OpenSource-Cursor-Alternative/" />
+    <id>https://embry.io/posts/2025-07-29-OpenSource-Cursor-Alternative/</id>
+    <content src="https://embry.io/posts/2025-07-29-OpenSource-Cursor-Alternative/" />
     <author>
       <name>Harsh Overseer</name>
     </author>
@@ -135,13 +136,13 @@ Its probably safe to say that AI assisted coding is not going away any time soo.
   
   <entry>
     <title>Building a serverless GenAI app with Nova foundation models and AWS Lambda</title>
-    <link href="http://localhost:4000/posts/2025-06-10-Building-AWS-Lambda-with-Nova-Lite/" rel="alternate" type="text/html" title="Building a serverless GenAI app with Nova foundation models and AWS Lambda" />
+    <link href="https://embry.io/posts/2025-06-10-Building-AWS-Lambda-with-Nova-Lite/" rel="alternate" type="text/html" title="Building a serverless GenAI app with Nova foundation models and AWS Lambda" />
     <published>2025-06-10T09:00:00+10:00</published>
   
     <updated>2027-01-01T11:43:42+11:00</updated>
   
-    <id>http://localhost:4000/posts/2025-06-10-Building-AWS-Lambda-with-Nova-Lite/</id>
-    <content src="http://localhost:4000/posts/2025-06-10-Building-AWS-Lambda-with-Nova-Lite/" />
+    <id>https://embry.io/posts/2025-06-10-Building-AWS-Lambda-with-Nova-Lite/</id>
+    <content src="https://embry.io/posts/2025-06-10-Building-AWS-Lambda-with-Nova-Lite/" />
     <author>
       <name>Harsh Overseer</name>
     </author>
@@ -171,13 +172,13 @@ Amazon recently introduced Nova Foundation Models as a part of Amazon Bedrock (a
   
   <entry>
     <title>Prototyping Gemini pro on mobile</title>
-    <link href="http://localhost:4000/posts/2023-10-13-Prototyping-gemini-pro-on-mobile/" rel="alternate" type="text/html" title="Prototyping Gemini pro on mobile" />
+    <link href="https://embry.io/posts/2023-10-13-Prototyping-gemini-pro-on-mobile/" rel="alternate" type="text/html" title="Prototyping Gemini pro on mobile" />
     <published>2023-12-21T10:30:00+11:00</published>
   
     <updated>2023-12-21T10:30:00+11:00</updated>
   
-    <id>http://localhost:4000/posts/2023-10-13-Prototyping-gemini-pro-on-mobile/</id>
-    <content src="http://localhost:4000/posts/2023-10-13-Prototyping-gemini-pro-on-mobile/" />
+    <id>https://embry.io/posts/2023-10-13-Prototyping-gemini-pro-on-mobile/</id>
+    <content src="https://embry.io/posts/2023-10-13-Prototyping-gemini-pro-on-mobile/" />
     <author>
       <name>Harsh Overseer</name>
     </author>
