@@ -4,7 +4,7 @@
   <id>http://localhost:4000/</id>
   <title>Harsh Overseer</title>
   <subtitle></subtitle>
-  <updated>2027-01-01T14:23:37+11:00</updated>
+  <updated>2027-01-01T14:25:14+11:00</updated>
   <author>
     <name>Harsh Overseer</name>
     <uri>http://localhost:4000/</uri>
@@ -24,7 +24,7 @@
     <link href="http://localhost:4000/posts/2027-01-01-Rules-for-2027/" rel="alternate" type="text/html" title="Six-Seven 🤷" />
     <published>2027-01-01T06:00:00+11:00</published>
   
-    <updated>2027-01-01T14:18:17+11:00</updated>
+    <updated>2027-01-01T14:23:47+11:00</updated>
   
     <id>http://localhost:4000/posts/2027-01-01-Rules-for-2027/</id>
     <content src="http://localhost:4000/posts/2027-01-01-Rules-for-2027/" />
