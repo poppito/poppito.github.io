@@ -42,7 +42,7 @@ const resource = [
 const allowedDomains = [
   
 
-  'embry.io',
+  'localhost:4000',
 
   
 
